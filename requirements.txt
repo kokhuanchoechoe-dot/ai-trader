@@ -1,0 +1,9 @@
+streamlit
+yfinance
+pandas
+pandas_ta
+plotly
+scikit-learn
+requests
+beautifulsoup4
+textblob
